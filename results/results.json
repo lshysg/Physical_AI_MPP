@@ -1,0 +1,155 @@
+{
+  "settings": {
+    "cart_mass": 0.5,
+    "pole_mass_nom": 0.2,
+    "kp0": 20.0,
+    "kd0": 5.0,
+    "theta0": 0.08
+  },
+  "baseline": {
+    "fall_time": 0.644
+  },
+  "frequency": [
+    {
+      "freq": 1000,
+      "fall": null,
+      "stable": true,
+      "max_theta": 0.08
+    },
+    {
+      "freq": 500,
+      "fall": null,
+      "stable": true,
+      "max_theta": 0.08
+    },
+    {
+      "freq": 200,
+      "fall": null,
+      "stable": true,
+      "max_theta": 0.08
+    },
+    {
+      "freq": 100,
+      "fall": null,
+      "stable": true,
+      "max_theta": 0.08
+    },
+    {
+      "freq": 50,
+      "fall": null,
+      "stable": true,
+      "max_theta": 0.08
+    },
+    {
+      "freq": 20,
+      "fall": null,
+      "stable": true,
+      "max_theta": 0.08
+    },
+    {
+      "freq": 10,
+      "fall": null,
+      "stable": true,
+      "max_theta": 0.8570013711283626
+    },
+    {
+      "freq": 5,
+      "fall": 0.6200000000000004,
+      "stable": false,
+      "max_theta": 1.588184062076114
+    }
+  ],
+  "critical_freq": 5,
+  "delay": [
+    {
+      "delay": 0,
+      "actual_delay": 0.0,
+      "fall": null,
+      "stable": true,
+      "max_theta": 0.08
+    },
+    {
+      "delay": 5,
+      "actual_delay": 4.0,
+      "fall": null,
+      "stable": true,
+      "max_theta": 0.08
+    },
+    {
+      "delay": 10,
+      "actual_delay": 10.0,
+      "fall": null,
+      "stable": true,
+      "max_theta": 0.08
+    },
+    {
+      "delay": 20,
+      "actual_delay": 20.0,
+      "fall": null,
+      "stable": true,
+      "max_theta": 0.08
+    },
+    {
+      "delay": 50,
+      "actual_delay": 50.0,
+      "fall": null,
+      "stable": true,
+      "max_theta": 0.08
+    },
+    {
+      "delay": 100,
+      "actual_delay": 100.0,
+      "fall": 1.54999999999994,
+      "stable": false,
+      "max_theta": 1.5753538630692934
+    },
+    {
+      "delay": 200,
+      "actual_delay": 200.0,
+      "fall": 0.7320000000000005,
+      "stable": false,
+      "max_theta": 1.5709265732724278
+    }
+  ],
+  "critical_delay": 100,
+  "mass": {
+    "fixed_fall": 7.92200000000098,
+    "adaptive_fall": null,
+    "adaptive_max_theta": 0.08,
+    "m_hat_after_jump": 1.935779901316439,
+    "schedule": [
+      [
+        0.0,
+        0.2
+      ],
+      [
+        2.0,
+        2.0
+      ]
+    ]
+  },
+  "failop_noise": [
+    {
+      "mode": "Fail-Safe (без детектора)",
+      "fall": null,
+      "max_theta": 0.27408241035035746
+    },
+    {
+      "mode": "Fail-Operational (с детектором)",
+      "fall": null,
+      "max_theta": 0.31028053129846783
+    }
+  ],
+  "failop_frozen": [
+    {
+      "mode": "Fail-Safe (без детектора)",
+      "fall": 6.401000000000472,
+      "max_theta": 1.5748948300627166
+    },
+    {
+      "mode": "Fail-Operational (с детектором)",
+      "fall": null,
+      "max_theta": 0.09151263921462696
+    }
+  ]
+}

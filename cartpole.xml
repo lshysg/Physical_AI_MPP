@@ -1,0 +1,31 @@
+<mujoco model="cartpole_variant4">
+  <!-- Минимальная модель cart-pole для лабораторной работы №1, вариант 4.
+       Масса маятника задаётся атрибутом mass геометрии pole_geom и может
+       меняться во время эпизода (см. lab1_variant4.py). -->
+  <option timestep="0.001" gravity="0 0 -9.81" integrator="RK4"/>
+
+  <default>
+    <geom contype="1" conaffinity="1"/>
+  </default>
+
+  <worldbody>
+    <light name="light" pos="0 -2 3" dir="0 1 -1" diffuse="0.8 0.8 0.8"/>
+    <geom name="floor" type="plane" size="6 6 0.05" rgba="0.92 0.92 0.92 1"/>
+
+    <body name="cart" pos="0 0 0.075">
+      <joint name="slider" type="slide" axis="1 0 0" damping="0.05"/>
+      <geom name="cart_geom" type="box" size="0.10 0.06 0.06"
+            mass="0.5" rgba="0.35 0.45 0.70 1"/>
+
+      <body name="pole" pos="0 0 0">
+        <joint name="hinge" type="hinge" axis="0 1 0" damping="0.002"/>
+        <geom name="pole_geom" type="capsule" fromto="0 0 0 0 0 0.50"
+              size="0.02" mass="0.2" rgba="0.80 0.20 0.20 1"/>
+      </body>
+    </body>
+  </worldbody>
+
+  <actuator>
+    <motor name="force" joint="slider" ctrlrange="-60 60" gear="1"/>
+  </actuator>
+</mujoco>
